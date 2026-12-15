@@ -258,21 +258,4 @@ All rights reserved.
 
 ## System Architecture Diagram
 
-```mermaid
-flowchart TD
-    A[Hotel Guests] --> B[Public Website]
-    A --> C[Digital QR Menu]
-    D[Hotel and Cafe Staff] --> E[Management Panel]
-    B --> F[Nginx HTTPS]
-    C --> F
-    E --> F
-    F --> G[PHP Website]
-    F --> H[React Frontend]
-    H --> I[Node.js REST API]
-    I --> J[Prisma ORM]
-    J --> K[(PostgreSQL)]
-    L[Linux VPS and Docker] --> H
-    L --> I
-    L --> K
-    M[Certbot SSL Automation] --> F
-```
+![Adineh System Architecture](architecture.png)
