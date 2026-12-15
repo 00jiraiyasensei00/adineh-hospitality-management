@@ -252,3 +252,30 @@ All rights reserved.
 | ![](13-user-management.png) | ![](14-account-management.png) | ![](15-password-management.png) |
 
 *Sensitive operational information has been redacted for portfolio presentation.*
+
+
+---
+
+## System Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Hotel Guests] --> B[Public Website]
+    C[Hotel and Cafe Staff] --> D[Management Panel]
+    A --> E[Digital QR Menu]
+
+    B --> F[Nginx / HTTPS]
+    D --> F
+    E --> F
+
+    F --> G[PHP Website]
+    F --> H[React and TypeScript]
+    H --> I[Node.js REST API]
+    I --> J[Prisma ORM]
+    J --> K[(PostgreSQL Database)]
+
+    L[Linux VPS and Docker] --> H
+    L --> I
+    L --> K
+    M[Certbot SSL Automation] --> F
+```
