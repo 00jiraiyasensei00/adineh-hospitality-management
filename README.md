@@ -261,19 +261,16 @@ All rights reserved.
 ```mermaid
 flowchart TD
     A[Hotel Guests] --> B[Public Website]
-    C[Hotel and Cafe Staff] --> D[Management Panel]
-    A --> E[Digital QR Menu]
-
-    B --> F[Nginx / HTTPS]
-    D --> F
+    A --> C[Digital QR Menu]
+    D[Hotel and Cafe Staff] --> E[Management Panel]
+    B --> F[Nginx HTTPS]
+    C --> F
     E --> F
-
     F --> G[PHP Website]
-    F --> H[React and TypeScript]
+    F --> H[React Frontend]
     H --> I[Node.js REST API]
     I --> J[Prisma ORM]
-    J --> K[(PostgreSQL Database)]
-
+    J --> K[(PostgreSQL)]
     L[Linux VPS and Docker] --> H
     L --> I
     L --> K
