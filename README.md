@@ -1,3 +1,5 @@
+![Adineh Hospitality Management Platform](cover.png)
+
 Adineh Hospitality Management Platform
 
 Integrated Hospitality, POS & Business Automation System
@@ -214,3 +216,39 @@ Hospitality Technology · Digital Transformation · Business Automation · Hotel
 © 2026 Adineh Hospitality Management Platform — Arash Pourzakaria
 
 All rights reserved.
+
+---
+
+## Application Screenshots
+
+### Website & Customer Experience
+
+| Official Website | Online Reservation | Digital QR Menu |
+|---|---|---|
+| ![](01-hotel-website.png) | ![](02-reservation-request.png) | ![](07-digital-menu.png) |
+
+### Administration & Dashboard
+
+| Secure Login | Management Dashboard | Navigation |
+|---|---|---|
+| ![](03-secure-login.png) | ![](04-dashboard.png) | ![](05-navigation.png) |
+
+### Café & Restaurant Operations
+
+| Order Management | Menu Management | Purchasing |
+|---|---|---|
+| ![](06-order-entry.png) | ![](08-menu-management.png) | ![](09-purchasing.png) |
+
+### Hotel & Financial Management
+
+| Room Management | Reservations | Cashbox & POS |
+|---|---|---|
+| ![](10-room-management.png) | ![](11-reservation-management.png) | ![](12-cashbox.png) |
+
+### User Administration & Security
+
+| User Management | Account Management | Password Security |
+|---|---|---|
+| ![](13-user-management.png) | ![](14-account-management.png) | ![](15-password-management.png) |
+
+*Sensitive operational information has been redacted for portfolio presentation.*
